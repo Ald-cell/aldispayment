@@ -86,9 +86,7 @@ Login → Dashboard → Pilih Layanan → Input Data → Validasi → Pilih Meto
 
 ## Live Demo
 
-Belum tersedia.
-
-Link GitHub Pages akan ditambahkan setelah proses deployment berhasil.
+https://ald-cell.github.io/aldispayment/
 
 ## Catatan
 

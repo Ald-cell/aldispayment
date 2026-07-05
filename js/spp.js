@@ -13,11 +13,60 @@ const SPPModule = {
     qrisTimerInterval: null,
     isProcessingPayment: false,
 
+    updateActiveSemester() {
+        const semesterElement =
+            document.getElementById("activeSemester");
+
+        if (!semesterElement) {
+            return;
+        }
+
+        const now = new Date();
+
+        const currentYear =
+            now.getFullYear();
+
+        const currentMonth =
+            now.getMonth() + 1;
+
+        let academicStartYear;
+        let academicEndYear;
+        let semesterName;
+
+        if (currentMonth <= 6) {
+            academicStartYear =
+                currentYear - 1;
+
+            academicEndYear =
+                currentYear;
+
+            semesterName =
+                "Genap";
+        } else {
+            academicStartYear =
+                currentYear;
+
+            academicEndYear =
+                currentYear + 1;
+
+            semesterName =
+                "Ganjil";
+        }
+
+        semesterElement.textContent =
+            `${academicStartYear}/${academicEndYear} ${semesterName}`;
+    },
+
     initialize() {
         this.cacheElements();
+
+        this.updateActiveSemester();
+
         this.bindEvents();
 
-        console.log("SPPModule Part 4A berhasil dimuat.");
+        console.log(
+            "SPPModule Part 4A berhasil dimuat."
+        );
     },
 
     cacheElements() {

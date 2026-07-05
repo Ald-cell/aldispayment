@@ -103,3 +103,9 @@ Nama: Aldiyanra Saputra
 ## Lisensi
 
 Proyek ini dibuat untuk keperluan pembelajaran dan pengembangan aplikasi web.
+
+
+## Link video Youtube
+Video demo berikut menampilkan implementasi dan penggunaan aplikasi Aldispayment, mulai dari proses login, dashboard interaktif, pembayaran multi-layanan, metode pembayaran, transaksi berhasil, riwayat transaksi, notifikasi, hingga responsive design.
+
+▶️ [Tonton Video Demo Aldispayment di YouTube](https://youtu.be/Yb-6LYAQhXw)
